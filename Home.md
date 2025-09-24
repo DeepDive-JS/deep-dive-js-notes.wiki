@@ -1,1 +1,7 @@
-Welcome to the deep-dive-js-notes wiki!
+## 프로젝트 목적
+
+목적 들어갈 자리
+
+## 프로젝트 구조
+
+구조 들어갈 자리
