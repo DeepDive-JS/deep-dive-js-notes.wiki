@@ -1,0 +1,15 @@
+## 프로젝트
+
+- [목적](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
+- [구조](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
+
+## 규칙
+
+- [운영](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/%EA%B7%9C%EC%B9%99#%EC%9A%B4%EC%98%81-%EA%B7%9C%EC%B9%99)
+- [브랜치](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/%EA%B7%9C%EC%B9%99#%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B7%9C%EC%B9%99)
+- [리뷰](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/%EA%B7%9C%EC%B9%99#%EB%A6%AC%EB%B7%B0-%EA%B7%9C%EC%B9%99)
+- [발표](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/%EA%B7%9C%EC%B9%99#%EB%B0%9C%ED%91%9C-%EA%B7%9C%EC%B9%99)
+
+## 질문
+
+- [1주차 질문](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
