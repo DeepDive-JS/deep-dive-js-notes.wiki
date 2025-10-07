@@ -1,1 +1,1 @@
-- [Miro](https://miro.com/app/board/uXjVJJjEaDQ=/?share_link_id=649465831251)
+- [Miro: 발표자료 바로가기](https://miro.com/app/board/uXjVJJjEaDQ=/?share_link_id=649465831251)
