@@ -1,7 +1,7 @@
 ## 프로젝트
 
-- [목적](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
-- [구조](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
+- [목적](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/3%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
+- [구조](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
 
 ## 규칙
 
