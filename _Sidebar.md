@@ -2,6 +2,7 @@
 
 - [목적](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AA%A9%EC%A0%81)
 - [구조](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
+- [챕터](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki#%EC%B1%95%ED%84%B0)
 
 ## 규칙
 
