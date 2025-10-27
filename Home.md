@@ -4,7 +4,7 @@
 서로의 질문과 인사이트를 토론하는 학습 중심 스터디입니다.
 - 질문·토론거리는 Issue로 등록하고 함께 논의합니다.
 - 매주 정해진 범위를 Issue에 등록하고 각자 요약 및 정리를 진행합니다.
-- 발표자는 **[Miro 보드](https://miro.com/app/board/uXjVJJjEaDQ=/?share_link_id=945163453782)**를 활용해 발표를 진행합니다.
+- 발표자는 [Miro 보드](https://miro.com/app/board/uXjVJJjEaDQ=/?share_link_id=945163453782)를 활용해 발표를 진행합니다.
 - 스터디 후 모든 기록과 Q&A는 Wiki에 정리합니다.
 
 ## 구조
