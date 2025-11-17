@@ -22,3 +22,4 @@
 - [7주차 질문](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/7%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
 - [8주차 질문](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/8%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
 - [9주차 질문](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/9%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
+- [10주차 질문](https://github.com/DeepDive-JS/deep-dive-js-notes/wiki/10%EC%A3%BC%EC%B0%A8-%EC%A7%88%EB%AC%B8)
